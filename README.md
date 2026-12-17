@@ -93,7 +93,7 @@ Host correlation does not establish actual lateral movement.
 ## Troubleshooting
 
 See [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for SOC-001
-through SOC-006, including symptoms, root causes,
+through SOC-010, including symptoms, root causes,
 corrective actions and verification.
 
 The Docker Kibana health-check refinement remains pending.

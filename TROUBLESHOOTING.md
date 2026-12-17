@@ -109,3 +109,55 @@ Host auditd remained active without lost events.
 - All 91 tracked files and 30 graphics were preserved.
 - Preventive action: Use shorter terminal command blocks.
 - Status: Publishing integrity independently verified.
+
+## SOC-008 - Interrupted runtime cleanup
+
+- Classification: Unexpected cleanup interruption.
+- Symptom: Laboratory ports 2222 and 5601 remained occupied.
+- Cause: Previous cleanup did not finish. Terminal paste
+  interruption is suspected but not conclusively established.
+- Resolution: Repeated targeted container, image, network
+  and temporary swap cleanup using shorter command blocks.
+- Verification: Zero remaining containers and images.
+- All four laboratory ports released.
+- Three persistent recovery volumes deliberately retained.
+- Provider access services preserved.
+
+## SOC-009 - Ubuntu auxiliary service failures
+
+- Classification: Host service warning.
+- Affected services: apt-news.service and esm-cache.service.
+- Symptom: Both services reported failed status.
+- Root cause: Not established.
+- Relationship to laboratory: Not established.
+- Action: Private system journal diagnostics preserved.
+- Verification: Diagnostic checksum passed.
+- No provider service configuration modified.
+- Status: Unresolved auxiliary service warning.
+- Core provider access services remained operational.
+
+## SOC-010 - Docker socket permission denied
+
+- Classification: Shell permission issue.
+- Symptom: Current shell could not access the Docker API.
+- Root cause: Docker supplementary group membership was
+  missing from the current shell's active credentials.
+- Account membership in the Docker group was confirmed.
+- Docker socket ownership and permissions were correct.
+- Resolution: Used sudo docker for final verification.
+- Verification: Docker resource inspection succeeded.
+- No daemon restart or socket permission changes required.
+
+## Final cleanup acceptance
+
+- Laboratory containers remaining: 0.
+- Docker images remaining: 0.
+- Laboratory audit watches remaining: 0.
+- Lost kernel audit events: 0.
+- Temporary swap remaining: 0 bytes.
+- Persistent recovery volumes retained: 3.
+- Available disk space: approximately 20 GB.
+- GitHub synchronisation verified.
+- Private recovery checksums verified.
+- All 30 portfolio graphics preserved.
+- Final technical validation: 22/22 passed.
