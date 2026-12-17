@@ -95,3 +95,17 @@ Host auditd remained active without lost events.
 - Original error evidence preserved privately.
 - The intentionally rejected authentication is a planned
   security simulation, not an infrastructure failure.
+
+## SOC-007 - Terminal paste syntax interruption
+
+- Classification: Unexpected command execution issue.
+- Symptom: Bash reported unexpected opening and closing
+  parentheses during final GitHub verification.
+- Probable cause: Terminal paste interruption or duplicated
+  command delimiters. Exact cause not confirmed.
+- Impact: No observed impact on GitHub publishing.
+- Verification: Local and remote commit hashes matched.
+- Public artifact verification passed.
+- All 91 tracked files and 30 graphics were preserved.
+- Preventive action: Use shorter terminal command blocks.
+- Status: Publishing integrity independently verified.
