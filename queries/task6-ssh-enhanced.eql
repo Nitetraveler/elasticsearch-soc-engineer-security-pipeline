@@ -1,0 +1,5 @@
+sequence by source.ip, user.name with maxspan=10m
+  [ authentication where event.outcome == "failure" ]
+  [ authentication where event.outcome == "failure" ]
+  [ authentication where event.outcome == "failure" ]
+  [ authentication where event.outcome == "success" ]

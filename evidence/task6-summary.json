@@ -1,0 +1,12 @@
+{
+  "author": "Tariq Hussain",
+  "original_eql_matches": 1,
+  "enhanced_eql_matches": 1,
+  "privileged_activity_matches": 3,
+  "original_validation_matches": 1,
+  "critical_parsing_errors": 0,
+  "maxspan": "10m",
+  "required_failure_count": 3,
+  "audit_field": "auditd.log.key",
+  "status": "PASS"
+}

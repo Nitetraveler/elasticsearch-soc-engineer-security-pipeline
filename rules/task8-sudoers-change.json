@@ -1,0 +1,15 @@
+{
+  "rule_id": "lab-sudoers-change",
+  "name": "Modification of sudoers.d Files (Lab)",
+  "description": "Detects sudoers-directory activity captured by the scoped Linux audit watch.",
+  "risk_score": 47,
+  "severity": "medium",
+  "type": "query",
+  "language": "kuery",
+  "index": ["soc-logs-*"],
+  "query": "event.module : \"auditd\" and auditd.log.key : \"sudoers_change\"",
+  "interval": "5m",
+  "from": "now-6h",
+  "enabled": true,
+  "tags": ["lab", "privilege-escalation"]
+}

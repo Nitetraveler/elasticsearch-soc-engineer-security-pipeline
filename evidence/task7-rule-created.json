@@ -1,0 +1,13 @@
+{
+  "id": "b133f8e2-2d40-4ba8-b385-165c978db2fc",
+  "rule_id": "lab-ssh-bruteforce-eql",
+  "name": "SSH Brute Force Followed by Success (Lab)",
+  "type": "eql",
+  "language": "eql",
+  "enabled": true,
+  "severity": "high",
+  "risk_score": 73,
+  "interval": "5m",
+  "from": "now-30m",
+  "threshold": null
+}

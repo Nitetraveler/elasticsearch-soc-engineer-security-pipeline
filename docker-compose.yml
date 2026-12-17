@@ -1,0 +1,65 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:${STACK_VERSION}
+    container_name: es01
+    environment:
+      node.name: es01
+      cluster.name: ${CLUSTER_NAME}
+      discovery.type: single-node
+      ELASTIC_PASSWORD: ${ELASTIC_PASSWORD}
+      bootstrap.memory_lock: "false"
+      xpack.security.enabled: "true"
+      xpack.security.http.ssl.enabled: "false"
+      xpack.license.self_generated.type: basic
+      ES_JAVA_OPTS: "-Xms768m -Xmx768m"
+    mem_limit: 1536m
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'curl -fsS -u "elastic:$$ELASTIC_PASSWORD" http://localhost:9200 | grep -q cluster_name'
+      interval: 10s
+      timeout: 10s
+      retries: 40
+      start_period: 30s
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:${STACK_VERSION}
+    container_name: kib01
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    environment:
+      SERVERNAME: kibana
+      ELASTICSEARCH_HOSTS: '["http://es01:9200"]'
+      ELASTICSEARCH_USERNAME: kibana_system
+      ELASTICSEARCH_PASSWORD: ${KIBANA_PASSWORD}
+      XPACK_ENCRYPTEDSAVEDOBJECTS_ENCRYPTIONKEY: ${KB_SAVED_OBJECTS_KEY}
+      XPACK_SECURITY_ENCRYPTIONKEY: ${KB_SECURITY_KEY}
+      XPACK_REPORTING_ENCRYPTIONKEY: ${KB_REPORTING_KEY}
+      NODE_OPTIONS: "--max-old-space-size=768"
+      TELEMETRY_ENABLED: "false"
+    mem_limit: 1280m
+    ports:
+      - "127.0.0.1:5601:5601"
+    volumes:
+      - kbdata:/usr/share/kibana/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'curl -fsS http://localhost:5601/api/status | grep -q ''"level":"available"'''
+      interval: 15s
+      timeout: 10s
+      retries: 40
+      start_period: 60s
+
+volumes:
+  esdata:
+  kbdata:
+
+networks:
+  default:
+    name: soc-net

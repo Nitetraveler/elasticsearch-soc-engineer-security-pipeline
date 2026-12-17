@@ -1,0 +1,13 @@
+{
+  "id": "90351f70-7ad0-4a62-a16f-5a382e866a39",
+  "rule_id": "lab-sudoers-change",
+  "name": "Modification of sudoers.d Files (Lab)",
+  "type": "query",
+  "language": "kuery",
+  "enabled": true,
+  "severity": "medium",
+  "risk_score": 47,
+  "interval": "5m",
+  "from": "now-6h",
+  "threshold": null
+}

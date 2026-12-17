@@ -1,0 +1,27 @@
+filebeat.modules:
+  - module: system
+    auth:
+      enabled: true
+      var.paths:
+        - /hostlogs/auth.log
+    syslog:
+      enabled: false
+
+  - module: auditd
+    log:
+      enabled: true
+      var.paths:
+        - /hostlogs/audit/audit.log
+
+output.logstash:
+  hosts:
+    - logstash:5044
+
+queue.mem:
+  events: 512
+  flush.min_events: 32
+  flush.timeout: 2s
+
+logging.level: info
+logging.metrics.enabled: false
+monitoring.enabled: false

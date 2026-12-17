@@ -1,0 +1,4 @@
+FROM soc-logs-*
+| WHERE user.name == "lowpriv"
+| STATS c = COUNT(*) BY event.outcome
+| SORT event.outcome

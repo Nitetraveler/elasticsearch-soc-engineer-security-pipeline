@@ -1,0 +1,60 @@
+{
+  "index_patterns": ["soc-logs-*"],
+  "priority": 300,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "refresh_interval": "1s"
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": {"type": "date"},
+        "message": {"type": "text"},
+        "tags": {"type": "keyword"},
+        "event": {
+          "properties": {
+            "module": {"type": "keyword"},
+            "dataset": {"type": "keyword"},
+            "category": {"type": "keyword"},
+            "action": {"type": "keyword"},
+            "outcome": {"type": "keyword"},
+            "kind": {"type": "keyword"}
+          }
+        },
+        "source": {
+          "properties": {
+            "ip": {"type": "ip"},
+            "port": {"type": "long"}
+          }
+        },
+        "user": {
+          "properties": {
+            "name": {"type": "keyword"}
+          }
+        },
+        "host": {
+          "properties": {
+            "name": {"type": "keyword"}
+          }
+        },
+        "process": {
+          "properties": {
+            "pid": {"type": "long"}
+          }
+        },
+        "auditd": {
+          "properties": {
+            "log": {
+              "properties": {
+                "key": {"type": "keyword"},
+                "record_type": {"type": "keyword"},
+                "sequence": {"type": "keyword"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

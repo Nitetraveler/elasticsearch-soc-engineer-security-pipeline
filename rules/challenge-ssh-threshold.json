@@ -1,0 +1,27 @@
+{
+  "rule_id": "lab-ssh-failure-threshold",
+  "name": "Repeated Authentication Failures (Lab)",
+  "description": "Detects at least five failed authentication events grouped by source IP.",
+  "risk_score": 50,
+  "severity": "medium",
+  "type": "threshold",
+  "language": "kuery",
+  "index": [
+    "soc-logs-*"
+  ],
+  "query": "event.category : \"authentication\" and event.outcome : \"failure\"",
+  "threshold": {
+    "field": [
+      "source.ip"
+    ],
+    "value": 5
+  },
+  "interval": "5m",
+  "from": "now-30m",
+  "enabled": true,
+  "tags": [
+    "lab",
+    "threshold",
+    "ssh"
+  ]
+}

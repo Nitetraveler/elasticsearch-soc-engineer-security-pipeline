@@ -1,0 +1,29 @@
+{
+  "size": 1,
+  "sort": [
+    {
+      "@timestamp": "desc"
+    }
+  ],
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "term": {
+            "user.name": "lowpriv"
+          }
+        },
+        {
+          "term": {
+            "event.outcome": "success"
+          }
+        },
+        {
+          "term": {
+            "source.ip": "172.18.0.1"
+          }
+        }
+      ]
+    }
+  }
+}

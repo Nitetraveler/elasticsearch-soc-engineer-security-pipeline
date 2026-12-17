@@ -1,0 +1,4 @@
+log/
+audit-targets/
+.env
+.env.*

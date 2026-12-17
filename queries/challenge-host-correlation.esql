@@ -1,0 +1,5 @@
+FROM soc-logs-*
+| WHERE host.name == "victim"
+| WHERE (event.category == "authentication" AND source.ip == TO_IP("172.18.0.1")) OR event.category == "process"
+| STATS events = COUNT(*) BY host.name, event.category
+| SORT events DESC

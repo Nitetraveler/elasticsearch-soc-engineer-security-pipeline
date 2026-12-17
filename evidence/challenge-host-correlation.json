@@ -1,0 +1,1 @@
+{"columns":[{"name":"events","type":"long"},{"name":"host.name","type":"keyword"},{"name":"event.category","type":"keyword"}],"values":[[30,"victim","process"],[11,"victim","authentication"]]}

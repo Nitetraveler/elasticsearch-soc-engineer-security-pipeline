@@ -1,0 +1,8 @@
+Author: Tariq Hussain
+Authentication records: 15
+Audit records: 20
+Legitimate SSH authentication: PASS
+Execution audit watch: PASS
+Sudoers directory audit watch: PASS
+Host audit daemon preserved: PASS
+Localhost isolation: PASS

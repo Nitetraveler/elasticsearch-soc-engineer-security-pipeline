@@ -1,0 +1,22 @@
+[
+  {
+    "fixture": "exec_track",
+    "result": "PASS",
+    "audit_key": "exec_track"
+  },
+  {
+    "fixture": "null-key-1",
+    "result": "PASS",
+    "audit_key": null
+  },
+  {
+    "fixture": "null-key-2",
+    "result": "PASS",
+    "audit_key": null
+  },
+  {
+    "fixture": "sudoers_change",
+    "result": "PASS",
+    "audit_key": "sudoers_change"
+  }
+]

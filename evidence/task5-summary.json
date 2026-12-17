@@ -1,0 +1,16 @@
+{
+  "author": "Tariq Hussain",
+  "source_ip": "172.18.0.1",
+  "user": "lowpriv",
+  "target_host": "victim",
+  "total_failures": 6,
+  "total_successes": 1,
+  "preceding_failures_within_10_minutes": 6,
+  "sequence_duration_seconds": 144.642,
+  "first_failure": "2026-12-17T06:47:11.893Z",
+  "successful_login": "2026-12-17T06:49:36.535Z",
+  "query_dsl": "PASS",
+  "esql": "PASS",
+  "success_pivot": "PASS",
+  "chronological_pattern": "PASS"
+}

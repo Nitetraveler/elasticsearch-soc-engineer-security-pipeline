@@ -1,0 +1,9 @@
+{
+  "author": "Tariq Hussain",
+  "authentication_failures": 6,
+  "authentication_successes": 1,
+  "new_sudoers_audit_events": 1,
+  "critical_parsing_errors": 0,
+  "restricted_privileged_execution": true,
+  "additional_privileges_granted": false
+}

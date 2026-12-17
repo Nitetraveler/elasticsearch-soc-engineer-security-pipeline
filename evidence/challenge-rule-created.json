@@ -1,0 +1,18 @@
+{
+  "id": "1147a4c6-55fb-4937-8bdb-9f578a9bc526",
+  "rule_id": "lab-ssh-failure-threshold",
+  "name": "Repeated Authentication Failures (Lab)",
+  "type": "threshold",
+  "language": "kuery",
+  "enabled": true,
+  "severity": "medium",
+  "risk_score": 50,
+  "interval": "5m",
+  "from": "now-30m",
+  "threshold": {
+    "field": [
+      "source.ip"
+    ],
+    "value": 5
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "modules": {
+    "doc_count_error_upper_bound": 0,
+    "sum_other_doc_count": 0,
+    "buckets": [
+      {
+        "key": "system",
+        "doc_count": 23
+      },
+      {
+        "key": "auditd",
+        "doc_count": 20
+      }
+    ]
+  },
+  "categories": {
+    "doc_count_error_upper_bound": 0,
+    "sum_other_doc_count": 0,
+    "buckets": [
+      {
+        "key": "authentication",
+        "doc_count": 23
+      },
+      {
+        "key": "process",
+        "doc_count": 20
+      }
+    ]
+  },
+  "audit_keys": {
+    "doc_count_error_upper_bound": 0,
+    "sum_other_doc_count": 0,
+    "buckets": [
+      {
+        "key": "exec_track",
+        "doc_count": 2
+      },
+      {
+        "key": "sudoers_change",
+        "doc_count": 2
+      }
+    ]
+  }
+}

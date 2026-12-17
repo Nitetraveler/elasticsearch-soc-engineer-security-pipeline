@@ -1,0 +1,120 @@
+{
+  "author": "Tariq Hussain",
+  "timestamp": "2026-12-17T06:58:38.869906+00:00",
+  "total_checks": 22,
+  "passed": 22,
+  "failed": 0,
+  "acceptance": "PASS",
+  "results": [
+    {
+      "check": "01 - Elasticsearch 8.14.3 reachable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "02 - Kibana available",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "03 - All five laboratory containers running",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "04 - SOC documents present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "05 - Failed authentications indexed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "06 - Auditd process events indexed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "07 - Original EQL validation sequence matches",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "08 - SSH EQL rule operational",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "09 - SSH EQL alerts generated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "10 - Sudoers KQL rule operational",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "11 - Sudoers KQL alerts generated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "12 - Challenge threshold rule operational",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "13 - Independent threshold alerts generated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "14 - ES|QL host correlation verified",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "15 - Enhanced same-user EQL sequence matches",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "16 - Privileged activity EQL matches",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "17 - Zero critical parsing errors",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "18 - All task and challenge evidence checksums valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "19 - Provider services and listeners preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "20 - Host audit enabled with zero lost events",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "21 - Laboratory API and SSH ports isolated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "22 - All four parser regression tests passed",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

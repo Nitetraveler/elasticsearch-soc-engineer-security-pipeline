@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+private/
+victim/log/
+victim/audit-targets/
+certs/
+passwords.txt
+*.pem
+*.key
+*.p12
+*.keystore
+*.tar.gz
+*.dump
+__pycache__/
+.venv/

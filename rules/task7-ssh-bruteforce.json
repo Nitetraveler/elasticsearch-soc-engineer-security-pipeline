@@ -1,0 +1,21 @@
+{
+  "rule_id": "lab-ssh-bruteforce-eql",
+  "name": "SSH Brute Force Followed by Success (Lab)",
+  "description": "Detects three failed authentications followed by success from the same source IP within ten minutes.",
+  "risk_score": 73,
+  "severity": "high",
+  "type": "eql",
+  "language": "eql",
+  "index": [
+    "soc-logs-*"
+  ],
+  "query": "sequence by source.ip with maxspan=10m\n  [ authentication where event.outcome == \"failure\" ]\n  [ authentication where event.outcome == \"failure\" ]\n  [ authentication where event.outcome == \"failure\" ]\n  [ authentication where event.outcome == \"success\" ]\n",
+  "interval": "5m",
+  "from": "now-30m",
+  "enabled": true,
+  "tags": [
+    "lab",
+    "brute-force",
+    "ssh"
+  ]
+}

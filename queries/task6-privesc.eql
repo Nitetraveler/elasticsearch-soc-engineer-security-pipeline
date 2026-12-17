@@ -1,0 +1,1 @@
+process where auditd.log.key == "sudoers_change"

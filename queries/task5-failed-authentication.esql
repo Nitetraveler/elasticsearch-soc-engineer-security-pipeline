@@ -1,0 +1,4 @@
+FROM soc-logs-*
+| WHERE event.outcome == "failure"
+| STATS fails = COUNT(*) BY source.ip, user.name
+| SORT fails DESC

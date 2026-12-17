@@ -1,0 +1,40 @@
+{
+  "size": 100,
+  "sort": [
+    {
+      "@timestamp": "asc"
+    }
+  ],
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "term": {
+            "user.name": "lowpriv"
+          }
+        },
+        {
+          "term": {
+            "source.ip": "172.18.0.1"
+          }
+        },
+        {
+          "terms": {
+            "event.outcome": [
+              "failure",
+              "success"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_source": [
+    "@timestamp",
+    "event.outcome",
+    "event.action",
+    "source.ip",
+    "user.name",
+    "host.name"
+  ]
+}

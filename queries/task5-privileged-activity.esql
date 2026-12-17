@@ -1,0 +1,6 @@
+FROM soc-logs-*
+| WHERE event.module == "auditd"
+| WHERE auditd.log.key == "sudoers_change"
+| KEEP @timestamp, host.name, event.action, auditd.log.key
+| SORT @timestamp DESC
+| LIMIT 20
